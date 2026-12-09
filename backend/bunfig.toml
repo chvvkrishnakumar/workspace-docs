@@ -1,0 +1,12 @@
+[install]
+# Install dependencies automatically
+auto = "fallback"
+
+[install.cache]
+# Cache packages for faster installs
+dir = "~/.bun/install/cache"
+
+[run]
+# Hot reload in development
+shell = "bun"
+
